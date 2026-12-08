@@ -1,4 +1,4 @@
-# Diamond Price Predictor
+Diamond Price Predictor
 
 A neural network built with Keras that predicts the price of a diamond from its physical characteristics, served as an interactive web app with Streamlit.
 
