@@ -16,7 +16,7 @@ You enter a diamond's carat, cut, colour, clarity and measurements, and the app 
 
 ## Dataset
 
-- **Source:** the *Diamonds Prices 2022* dataset on Kaggle (~54,000 diamonds).
+- **Source:** the *Diamonds Prices 2022* dataset(~54,000 diamonds).
 - **Target:** `price` (US dollars).
 - **Features (9):**
 
@@ -90,13 +90,6 @@ The network matches the Random Forest to within about 1.5%. The usual finding fo
 - The model only knows the ranges in the training data, so unusual inputs will give unreliable estimates.
 - It estimates a market price from the dataset's 2022 prices. It is not a valuation.
 
-## Ideas for improvement
-
-- Train on `log1p(price)` to handle the right-skewed target.
-- Add a `volume = x * y * z` feature.
-- Compare against XGBoost / LightGBM.
-- Use a separate validation set and ensemble several seeds.
-- Remove the few rows with impossible zero dimensions.
 
 ## Run it locally
 
